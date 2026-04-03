@@ -1,0 +1,1790 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Koris Digital — Votre boutique en ligne en 7 jours · Offre Avril</title>
+  <meta name="description" content="Lancez votre boutique e-commerce en 7 jours pour 500€. Offre spéciale avril — 10 places seulement. Koris Digital." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+  <style>
+    /* ─── RESET & BASE ─────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black:   #080808;
+      --dark:    #111111;
+      --card:    #161616;
+      --border:  rgba(255,255,255,.07);
+      --white:   #f5f5f5;
+      --muted:   #888;
+      --accent:  #7c6af7;
+      --accent2: #a78bfa;
+      --gold:    #f4c94e;
+      --red:     #e85d5d;
+      --green:   #4ade80;
+      --radius:  14px;
+      --fs-xl:   clamp(2.4rem, 5.5vw, 4rem);
+      --fs-lg:   clamp(1.7rem, 3.5vw, 2.4rem);
+      --fs-md:   clamp(1.1rem, 2vw, 1.3rem);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    /* ─── UTILITIES ────────────────────────────────────────── */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 100px;
+      border: 1px solid var(--border);
+      color: var(--accent2);
+      background: rgba(124,106,247,.08);
+      margin-bottom: 20px;
+    }
+
+    .section { padding: 90px 0; }
+    .section--tight { padding: 60px 0; }
+
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 0 24px;
+    }
+
+    /* ─── GLOW EFFECTS ─────────────────────────────────────── */
+    .glow-purple {
+      position: absolute;
+      width: 600px; height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(124,106,247,.18) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* ─── NAVBAR ───────────────────────────────────────────── */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(8,8,8,.85);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 24px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav__logo {
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: -.02em;
+      color: var(--white);
+    }
+
+    .nav__logo span { color: var(--accent2); }
+
+    .nav__cta {
+      background: var(--accent);
+      color: #fff;
+      font-size: .82rem;
+      font-weight: 700;
+      padding: 9px 18px;
+      border-radius: 8px;
+      transition: opacity .2s;
+    }
+    .nav__cta:hover { opacity: .85; }
+
+    /* ─── HERO ─────────────────────────────────────────────── */
+    .hero {
+      position: relative;
+      padding: 140px 0 100px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .hero .glow-purple {
+      top: -200px; left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .hero__eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: .8rem;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--accent2);
+      margin-bottom: 28px;
+    }
+
+    .hero__eyebrow .dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--accent2);
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50%       { opacity: .5; transform: scale(1.3); }
+    }
+
+    .hero__title {
+      font-size: var(--fs-xl);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -.03em;
+      margin-bottom: 28px;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero__title .highlight {
+      background: linear-gradient(135deg, var(--accent2), #c084fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero__sub {
+      font-size: var(--fs-md);
+      color: var(--muted);
+      max-width: 560px;
+      margin: 0 auto 48px;
+      font-weight: 400;
+    }
+
+    .hero__sub strong { color: var(--white); font-weight: 600; }
+
+    .hero__ctas {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform .15s, opacity .15s, box-shadow .15s;
+      border: none;
+      font-family: inherit;
+      text-decoration: none;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn:active { transform: translateY(0); }
+
+    .btn--primary {
+      background: var(--accent);
+      color: #fff;
+      padding: 16px 30px;
+      font-size: 1rem;
+      box-shadow: 0 0 30px rgba(124,106,247,.35);
+    }
+    .btn--primary:hover { box-shadow: 0 0 45px rgba(124,106,247,.5); }
+
+    .btn--ghost {
+      background: transparent;
+      color: var(--muted);
+      padding: 16px 24px;
+      font-size: .92rem;
+      border: 1px solid var(--border);
+    }
+    .btn--ghost:hover { color: var(--white); border-color: rgba(255,255,255,.2); }
+
+    .hero__scarcity {
+      margin-top: 40px;
+      font-size: .82rem;
+      color: var(--muted);
+    }
+
+    .hero__scarcity strong {
+      color: var(--red);
+      font-weight: 700;
+    }
+
+    /* ─── SPOTS BAR ────────────────────────────────────────── */
+    .spots-bar {
+      background: rgba(232,93,93,.07);
+      border: 1px solid rgba(232,93,93,.2);
+      border-radius: 10px;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      max-width: 600px;
+      margin: 32px auto 0;
+      font-size: .85rem;
+    }
+
+    .spots-bar .fire { font-size: 1.1rem; }
+    .spots-bar strong { color: var(--red); }
+
+    .spots-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .spots-dots span {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+    }
+
+    .spots-dots span.taken { background: var(--red); }
+    .spots-dots span.free  { background: rgba(255,255,255,.15); border: 1px solid rgba(255,255,255,.2); }
+
+    /* ─── EMPATHY SECTION ──────────────────────────────────── */
+    .empathy {
+      text-align: center;
+    }
+
+    .empathy__title {
+      font-size: var(--fs-lg);
+      font-weight: 800;
+      letter-spacing: -.025em;
+      margin-bottom: 20px;
+    }
+
+    .empathy__body {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto 40px;
+      line-height: 1.75;
+    }
+
+    .pain-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+      max-width: 540px;
+      margin: 0 auto 40px;
+      text-align: left;
+    }
+
+    .pain-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: .95rem;
+      color: var(--muted);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 16px 18px;
+      border-radius: 10px;
+    }
+
+    .pain-list li .icon { font-size: 1.2rem; flex-shrink: 0; margin-top: 1px; }
+
+    .empathy__bridge {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--white);
+      max-width: 580px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    .empathy__bridge em {
+      font-style: normal;
+      color: var(--accent2);
+    }
+
+    /* ─── OFFER BLOCK ──────────────────────────────────────── */
+    .offer {
+      text-align: center;
+    }
+
+    .offer__card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 50px 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .offer__card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent), var(--accent2), transparent);
+    }
+
+    .offer__title {
+      font-size: var(--fs-lg);
+      font-weight: 800;
+      letter-spacing: -.025em;
+      margin-bottom: 8px;
+    }
+
+    .offer__subtitle {
+      color: var(--muted);
+      margin-bottom: 40px;
+      font-size: 1rem;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 44px;
+      text-align: left;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 18px;
+      background: rgba(255,255,255,.03);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .feature-item__icon {
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .feature-item__text {
+      font-size: .9rem;
+      color: var(--white);
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    .feature-item__text small {
+      display: block;
+      color: var(--muted);
+      font-weight: 400;
+      font-size: .8rem;
+      margin-top: 2px;
+    }
+
+    /* ─── PRICE BLOCK ──────────────────────────────────────── */
+    .price-block {
+      background: rgba(124,106,247,.06);
+      border: 1px solid rgba(124,106,247,.2);
+      border-radius: 16px;
+      padding: 36px 32px;
+      max-width: 480px;
+      margin: 0 auto 44px;
+    }
+
+    .price-block__original {
+      font-size: .9rem;
+      color: var(--muted);
+      text-decoration: line-through;
+      margin-bottom: 4px;
+    }
+
+    .price-block__current {
+      font-size: 3.5rem;
+      font-weight: 900;
+      letter-spacing: -.04em;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .price-block__current sup {
+      font-size: 1.6rem;
+      font-weight: 700;
+      vertical-align: super;
+    }
+
+    .price-block__badge {
+      display: inline-block;
+      background: rgba(74,222,128,.1);
+      border: 1px solid rgba(74,222,128,.25);
+      color: var(--green);
+      font-size: .78rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 100px;
+      margin-bottom: 16px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .price-block__installment {
+      font-size: .88rem;
+      color: var(--muted);
+    }
+
+    .price-block__installment strong { color: var(--white); }
+
+    /* ─── TIMELINE ─────────────────────────────────────────── */
+    .timeline-section { text-align: center; }
+
+    .timeline {
+      position: relative;
+      max-width: 680px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 28px;
+      top: 0; bottom: 0;
+      width: 1px;
+      background: linear-gradient(to bottom, transparent, var(--accent), transparent);
+    }
+
+    .timeline__item {
+      display: flex;
+      gap: 28px;
+      margin-bottom: 32px;
+      position: relative;
+    }
+
+    .timeline__day {
+      flex-shrink: 0;
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: .75rem;
+      letter-spacing: .05em;
+      color: var(--accent2);
+      text-align: center;
+      line-height: 1.2;
+      z-index: 1;
+    }
+
+    .timeline__content {
+      flex: 1;
+      padding: 20px 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-top: 4px;
+    }
+
+    .timeline__content h4 {
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 8px;
+      color: var(--white);
+    }
+
+    .timeline__content ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .timeline__content ul li {
+      font-size: .85rem;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .timeline__content ul li::before {
+      content: '→';
+      color: var(--accent2);
+      font-size: .8rem;
+    }
+
+    /* ─── RESULTS SECTION ──────────────────────────────────── */
+    .results { text-align: center; }
+
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 48px;
+    }
+
+    .result-card {
+      padding: 28px 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      text-align: left;
+      transition: border-color .2s;
+    }
+
+    .result-card:hover { border-color: rgba(124,106,247,.3); }
+
+    .result-card__icon {
+      font-size: 1.6rem;
+      margin-bottom: 14px;
+    }
+
+    .result-card__title {
+      font-weight: 700;
+      font-size: .95rem;
+      margin-bottom: 6px;
+    }
+
+    .result-card__desc {
+      font-size: .85rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* ─── CONDITIONS SECTION ───────────────────────────────── */
+    .conditions { text-align: center; }
+
+    .conditions__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+      margin-top: 40px;
+      text-align: left;
+    }
+
+    .condition-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 18px 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: .9rem;
+    }
+
+    .condition-item .icon { flex-shrink: 0; font-size: 1rem; margin-top: 1px; }
+    .condition-item p { color: var(--muted); line-height: 1.5; }
+    .condition-item p strong { color: var(--white); display: block; margin-bottom: 2px; font-size: .92rem; }
+
+    /* ─── SELECTION SECTION ────────────────────────────────── */
+    .selection { text-align: center; }
+
+    .selection__intro {
+      font-size: 1rem;
+      color: var(--muted);
+      max-width: 540px;
+      margin: 0 auto 40px;
+      line-height: 1.7;
+    }
+
+    .checklist {
+      list-style: none;
+      max-width: 520px;
+      margin: 0 auto 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      text-align: left;
+    }
+
+    .checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: .95rem;
+      color: var(--white);
+    }
+
+    .check {
+      width: 22px; height: 22px;
+      border-radius: 50%;
+      background: rgba(74,222,128,.12);
+      border: 1px solid rgba(74,222,128,.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: .75rem;
+      color: var(--green);
+      font-weight: 700;
+      margin-top: 1px;
+    }
+
+    /* ─── BONUS SECTION ────────────────────────────────────── */
+    .bonus-card {
+      max-width: 520px;
+      margin: 0 auto;
+      background: linear-gradient(135deg, rgba(244,201,78,.06), rgba(124,106,247,.06));
+      border: 1px solid rgba(244,201,78,.2);
+      border-radius: 16px;
+      padding: 32px 36px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      text-align: left;
+    }
+
+    .bonus-card__icon { font-size: 2.2rem; flex-shrink: 0; }
+
+    .bonus-card__body h4 {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .bonus-card__body p {
+      font-size: .9rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* ─── SCARCITY SECTION ─────────────────────────────────── */
+    .scarcity {
+      text-align: center;
+    }
+
+    .scarcity__card {
+      max-width: 600px;
+      margin: 0 auto;
+      background: rgba(232,93,93,.05);
+      border: 1px solid rgba(232,93,93,.2);
+      border-radius: 18px;
+      padding: 44px 36px;
+    }
+
+    .scarcity__title {
+      font-size: var(--fs-lg);
+      font-weight: 800;
+      letter-spacing: -.025em;
+      margin-bottom: 16px;
+    }
+
+    .scarcity__desc {
+      color: var(--muted);
+      font-size: .95rem;
+      margin-bottom: 32px;
+      line-height: 1.7;
+    }
+
+    .waves {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .wave {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      text-align: left;
+    }
+
+    .wave__label {
+      font-size: .72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .wave__title {
+      font-weight: 700;
+      font-size: .95rem;
+      margin-bottom: 4px;
+    }
+
+    .wave__sub {
+      font-size: .8rem;
+      color: var(--muted);
+    }
+
+    .wave__progress {
+      margin-top: 12px;
+      height: 4px;
+      background: rgba(255,255,255,.08);
+      border-radius: 100px;
+      overflow: hidden;
+    }
+
+    .wave__bar {
+      height: 100%;
+      border-radius: 100px;
+      background: var(--accent);
+    }
+
+    /* ─── FORM SECTION ─────────────────────────────────────── */
+    .form-section {
+      text-align: center;
+    }
+
+    .form-section__title {
+      font-size: var(--fs-lg);
+      font-weight: 800;
+      letter-spacing: -.025em;
+      margin-bottom: 12px;
+    }
+
+    .form-section__sub {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 48px;
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .form-card {
+      max-width: 560px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 44px 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .form-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+    }
+
+    .form__group {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    .form__label {
+      display: block;
+      font-size: .82rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+
+    .form__input,
+    .form__select,
+    .form__textarea {
+      width: 100%;
+      background: rgba(255,255,255,.04);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--white);
+      font-family: inherit;
+      font-size: .95rem;
+      padding: 13px 16px;
+      outline: none;
+      transition: border-color .2s;
+    }
+
+    .form__input:focus,
+    .form__select:focus,
+    .form__textarea:focus {
+      border-color: rgba(124,106,247,.5);
+    }
+
+    .form__select option { background: #1a1a1a; }
+    .form__textarea { resize: vertical; min-height: 100px; }
+
+    .form__row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form__submit {
+      width: 100%;
+      margin-top: 8px;
+      padding: 17px;
+      font-size: 1.05rem;
+      border-radius: 10px;
+      cursor: pointer;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-family: inherit;
+      border: none;
+      transition: opacity .2s, box-shadow .2s;
+      box-shadow: 0 0 30px rgba(124,106,247,.3);
+    }
+
+    .form__submit:hover { opacity: .88; box-shadow: 0 0 50px rgba(124,106,247,.45); }
+
+    .form__note {
+      font-size: .78rem;
+      color: var(--muted);
+      margin-top: 16px;
+      line-height: 1.55;
+    }
+
+    /* ─── FINAL CTA ─────────────────────────────────────────── */
+    .final-cta {
+      text-align: center;
+      padding: 100px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .final-cta .glow-purple {
+      bottom: -300px; left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .final-cta__title {
+      font-size: var(--fs-xl);
+      font-weight: 900;
+      letter-spacing: -.03em;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    .final-cta__sub {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 40px;
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ─── FOOTER ────────────────────────────────────────────── */
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .footer__logo {
+      font-weight: 800;
+      font-size: .95rem;
+    }
+
+    .footer__logo span { color: var(--accent2); }
+
+    .footer__links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer__links a {
+      font-size: .8rem;
+      color: var(--muted);
+      transition: color .2s;
+    }
+
+    .footer__links a:hover { color: var(--white); }
+
+    .footer__copy {
+      font-size: .78rem;
+      color: #444;
+      width: 100%;
+      margin-top: 8px;
+    }
+
+    /* ─── SECTION HEADINGS ─────────────────────────────────── */
+    .section__title {
+      font-size: var(--fs-lg);
+      font-weight: 800;
+      letter-spacing: -.025em;
+      margin-bottom: 16px;
+    }
+
+    .section__subtitle {
+      font-size: 1rem;
+      color: var(--muted);
+      max-width: 560px;
+      margin: 0 auto 48px;
+    }
+
+    /* ─── TOAST NOTIFICATION ───────────────────────────────── */
+    .toast {
+      position: fixed;
+      bottom: 28px; right: 28px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: .9rem;
+      font-weight: 500;
+      box-shadow: 0 8px 32px rgba(0,0,0,.4);
+      z-index: 200;
+      opacity: 0;
+      transform: translateY(20px);
+      pointer-events: none;
+      transition: opacity .3s, transform .3s;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .toast__dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--red);
+      flex-shrink: 0;
+      animation: pulse 1.5s ease-in-out infinite;
+    }
+
+    /* ─── ICONS ─────────────────────────────────────────────── */
+    .feature-item__icon { color: var(--accent2); line-height: 1; }
+    .result-card__icon  { color: var(--accent2); line-height: 1; }
+    .condition-item .icon { color: var(--accent2); line-height: 1; }
+    .bonus-card__icon   { color: var(--gold); font-size: 2.2rem; line-height: 1; }
+    .spots-bar .fire    { color: var(--red); font-size: 1.2rem; display: flex; align-items: center; }
+    .pain-list li .icon { color: var(--accent2); line-height: 1; }
+
+    /* ─── PRICE STRIKE ──────────────────────────────────────── */
+    .price-strike {
+      color: var(--white);
+      text-decoration: line-through;
+      text-decoration-color: rgba(255,255,255,.55);
+      font-weight: 600;
+    }
+
+    /* ─── COUNTDOWN ─────────────────────────────────────────── */
+    .countdown-section { padding: 0; }
+
+    .countdown-bar {
+      background: rgba(124,106,247,.07);
+      border-top: 1px solid rgba(124,106,247,.18);
+      border-bottom: 1px solid rgba(124,106,247,.18);
+      padding: 22px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    .countdown-bar__label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: .82rem;
+      font-weight: 600;
+      color: var(--accent2);
+      letter-spacing: .05em;
+      text-transform: uppercase;
+    }
+
+    .countdown-units {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .countdown-unit { text-align: center; min-width: 52px; }
+
+    .countdown-unit__value {
+      display: block;
+      font-size: 2rem;
+      font-weight: 900;
+      letter-spacing: -.04em;
+      color: var(--white);
+      font-variant-numeric: tabular-nums;
+      line-height: 1;
+    }
+
+    .countdown-unit__label {
+      display: block;
+      font-size: .62rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      color: var(--muted);
+      margin-top: 5px;
+    }
+
+    .countdown-sep {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--accent2);
+      margin-bottom: 14px;
+      opacity: .7;
+    }
+
+    /* ─── RESPONSIVE ─────────────────────────────────────────── */
+    @media (max-width: 600px) {
+      .form__row { grid-template-columns: 1fr; }
+      .form-card  { padding: 32px 24px; }
+      .offer__card { padding: 36px 24px; }
+      .bonus-card { flex-direction: column; text-align: center; }
+      .scarcity__card { padding: 32px 24px; }
+      .waves { grid-template-columns: 1fr; }
+      .timeline::before { left: 24px; }
+      .timeline__day { width: 48px; height: 48px; font-size: .68rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ─── NAV ─────────────────────────────────────────────── -->
+  <nav class="nav">
+    <div class="nav__logo">Koris<span>.</span>Digital</div>
+    <a href="#formulaire" class="nav__cta">Postuler →</a>
+  </nav>
+
+  <!-- ─── TOAST ────────────────────────────────────────────── -->
+  <div class="toast" id="toast">
+    <span class="toast__dot"></span>
+    <span id="toast-text">Un entrepreneur vient de postuler</span>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- HERO                                                     -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="glow-purple"></div>
+    <div class="container">
+      <div class="hero__eyebrow">
+        <span class="dot"></span>
+        Offre Spéciale — Avril 2026
+      </div>
+
+      <h1 class="hero__title">
+        Votre boutique en ligne<br />
+        <span class="highlight">opérationnelle en 7 jours.</span>
+      </h1>
+
+      <p class="hero__sub">
+        Un site e-commerce 100% fonctionnel pour <strong>500€</strong> au lieu de <s class="price-strike">990€</s>.<br />
+        Prêt à vendre dès la première semaine. Offre limitée à 10 entrepreneurs sérieux.
+      </p>
+
+      <div class="hero__ctas">
+        <a href="#formulaire" class="btn btn--primary">
+          Je veux ma boutique →
+        </a>
+        <a href="#offre" class="btn btn--ghost">
+          Voir l'offre complète
+        </a>
+      </div>
+
+      <div class="spots-bar">
+        <span class="fire"><i class="ph ph-fire"></i></span>
+        <span><strong>7 places restantes</strong> sur 10 ce mois-ci</span>
+        <div class="spots-dots">
+          <span class="taken"></span>
+          <span class="taken"></span>
+          <span class="taken"></span>
+          <span class="free"></span>
+          <span class="free"></span>
+          <span class="free"></span>
+          <span class="free"></span>
+          <span class="free"></span>
+          <span class="free"></span>
+          <span class="free"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- COUNTDOWN                                                -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="countdown-section">
+    <div class="countdown-bar">
+      <div class="countdown-bar__label">
+        <i class="ph ph-clock-countdown"></i>
+        Offre expire le 30 avril 2026
+      </div>
+      <div class="countdown-units">
+        <div class="countdown-unit">
+          <span class="countdown-unit__value" id="cd-days">00</span>
+          <span class="countdown-unit__label">Jours</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-unit">
+          <span class="countdown-unit__value" id="cd-hours">00</span>
+          <span class="countdown-unit__label">Heures</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-unit">
+          <span class="countdown-unit__value" id="cd-mins">00</span>
+          <span class="countdown-unit__label">Minutes</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-unit">
+          <span class="countdown-unit__value" id="cd-secs">00</span>
+          <span class="countdown-unit__label">Secondes</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- EMPATHY                                                  -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="section empathy">
+    <div class="container">
+      <div class="tag">Je vous comprends</div>
+      <h2 class="empathy__title">
+        Vous avez une activité.<br />
+        Il vous manque juste la vitrine.
+      </h2>
+      <p class="empathy__body">
+        Vous êtes freelance, artisan, créateur ou e-commerçant en démarrage.
+        Vous savez exactement ce que vous vendez — mais vos ventes dépendent encore
+        des réseaux sociaux, du bouche-à-oreille, ou du temps que vous n'avez pas.
+      </p>
+
+      <ul class="pain-list">
+        <li><span class="icon"><i class="ph ph-prohibit"></i></span> Les agences demandent 2 000€, 3 000€ ou plus — hors budget.</li>
+        <li><span class="icon"><i class="ph ph-timer"></i></span> Créer votre site vous-même prendrait des semaines sans garantie de résultat.</li>
+        <li><span class="icon"><i class="ph ph-trend-down"></i></span> Chaque jour sans boutique, c'est des ventes perdues à vos concurrents.</li>
+        <li><span class="icon"><i class="ph ph-question"></i></span> Vous ne savez pas par où commencer : hébergement, paiements, SEO…</li>
+      </ul>
+
+      <p class="empathy__bridge">
+        J'ai moi-même vécu cette situation. C'est exactement pourquoi j'ai créé
+        <em>cette offre</em> : vous permettre de passer ce cap rapidement,
+        sans vous ruiner, et avec un résultat professionnel dès la première semaine.
+      </p>
+
+      <div style="margin-top: 36px;">
+        <a href="#formulaire" class="btn btn--primary" style="font-size:1rem; padding:16px 32px;">
+          Je saisis cette opportunité →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- OFFER                                                    -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="section offer" id="offre">
+    <div class="container">
+      <div class="tag">Ce que vous obtenez</div>
+      <h2 class="section__title">Un e-commerce complet.<br />Livré en 7 jours.</h2>
+      <p class="section__subtitle">
+        Tout ce qu'il vous faut pour commencer à vendre en ligne dès cette semaine.
+      </p>
+
+      <div class="offer__card">
+        <div class="features-grid">
+          <div class="feature-item">
+            <span class="feature-item__icon"><i class="ph ph-shopping-cart-simple"></i></span>
+            <div class="feature-item__text">
+              Vente en ligne 24h/24
+              <small>Votre boutique travaille pendant que vous dormez</small>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-item__icon"><i class="ph ph-credit-card"></i></span>
+            <div class="feature-item__text">
+              Paiements sécurisés
+              <small>CB, Stripe, PayPal — tout configuré pour vous</small>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-item__icon"><i class="ph ph-package"></i></span>
+            <div class="feature-item__text">
+              Gestion automatique des commandes
+              <small>Notifications, confirmations, suivi client</small>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-item__icon"><i class="ph ph-chart-bar"></i></span>
+            <div class="feature-item__text">
+              Tableau de bord simple
+              <small>Suivez vos ventes, clients et stocks facilement</small>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-item__icon"><i class="ph ph-globe"></i></span>
+            <div class="feature-item__text">
+              Vente France & international
+              <small>Ouvrez votre boutique au monde entier dès le départ</small>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-item__icon"><i class="ph ph-lightning"></i></span>
+            <div class="feature-item__text">
+              Image professionnelle immédiate
+              <small>Design premium, rapide et optimisé conversion</small>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-item__icon"><i class="ph ph-magnifying-glass"></i></span>
+            <div class="feature-item__text">
+              Structure SEO optimisée
+              <small>Fondations solides pour être trouvé sur Google</small>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-item__icon"><i class="ph ph-graduation-cap"></i></span>
+            <div class="feature-item__text">
+              Formation à la gestion
+              <small>On vous remet les clés et on vous apprend à conduire</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="price-block">
+          <div class="price-block__original">Prix réel : 990€</div>
+          <div class="price-block__current"><sup>€</sup>500</div>
+          <div class="price-block__badge">− 490€ · Offre Avril uniquement</div>
+          <div class="price-block__installment">
+            Ou paiement en <strong>2× 250€</strong> ou <strong>3× 167€</strong> sans frais
+          </div>
+        </div>
+
+        <a href="#formulaire" class="btn btn--primary" style="font-size:1.05rem; padding:18px 36px;">
+          Je veux ma boutique en 7 jours →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- TIMELINE                                                 -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="section timeline-section">
+    <div class="container">
+      <div class="tag">Le déroulement</div>
+      <h2 class="section__title">7 jours. Étape par étape.</h2>
+      <p class="section__subtitle">
+        Un processus clair, prévisible et rassurant — vous savez exactement où on en est chaque jour.
+      </p>
+
+      <div class="timeline">
+
+        <div class="timeline__item">
+          <div class="timeline__day">J1</div>
+          <div class="timeline__content">
+            <h4>Cadrage & Préparation</h4>
+            <ul>
+              <li>Prise de contact et brief complet</li>
+              <li>Vérification de vos prérequis</li>
+              <li>Choix hébergement & nom de domaine</li>
+              <li>Validation branding (logo, couleurs, univers)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__day">J2</div>
+          <div class="timeline__content">
+            <h4>Paiements & Configuration</h4>
+            <ul>
+              <li>Intégration Stripe / PayPal</li>
+              <li>Configuration des infos de facturation</li>
+              <li>Mise en place des accès sécurisés</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__day">J3</div>
+          <div class="timeline__content">
+            <h4>Page d'accueil — Landing Page</h4>
+            <ul>
+              <li>Design optimisé pour convertir</li>
+              <li>Mise en valeur de votre offre</li>
+              <li>Appels à l'action stratégiques</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__day">J4</div>
+          <div class="timeline__content">
+            <h4>Produits & Commandes</h4>
+            <ul>
+              <li>Ajout de vos produits (jusqu'à 20)</li>
+              <li>Configuration du tunnel d'achat</li>
+              <li>Paramétrage des commandes</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__day">J5</div>
+          <div class="timeline__content">
+            <h4>Pages essentielles</h4>
+            <ul>
+              <li>Page "À propos" — votre histoire</li>
+              <li>Page "Contact" — accessible et rassurante</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__day">J6</div>
+          <div class="timeline__content">
+            <h4>Tests & Ajustements</h4>
+            <ul>
+              <li>Test complet commandes, paiements, navigation</li>
+              <li>Cycle de modifications inclus</li>
+              <li>Vérifications UX et mobile</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__day">J7</div>
+          <div class="timeline__content">
+            <h4>Livraison & Mise en ligne</h4>
+            <ul>
+              <li>Mise en ligne officielle</li>
+              <li>Transmission de tous vos accès</li>
+              <li>Formation rapide à la gestion de la boutique</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- RESULTS                                                  -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="section results">
+    <div class="container">
+      <div class="tag">Ce que ça change pour vous</div>
+      <h2 class="section__title">Dès la semaine prochaine,<br />votre business change de dimension.</h2>
+
+      <div class="results-grid">
+        <div class="result-card">
+          <div class="result-card__icon"><i class="ph ph-money"></i></div>
+          <div class="result-card__title">Vendez sans être présent</div>
+          <p class="result-card__desc">Votre boutique encaisse 24h/24 pendant que vous gérez le reste de votre vie.</p>
+        </div>
+        <div class="result-card">
+          <div class="result-card__icon"><i class="ph ph-trophy"></i></div>
+          <div class="result-card__title">Image pro dès le premier clic</div>
+          <p class="result-card__desc">Un site soigné inspire confiance et convainc là où les réseaux sociaux montrent leurs limites.</p>
+        </div>
+        <div class="result-card">
+          <div class="result-card__icon"><i class="ph ph-device-mobile"></i></div>
+          <div class="result-card__title">Gérez tout depuis votre téléphone</div>
+          <p class="result-card__desc">Interface intuitive pour voir vos commandes, vos clients et vos revenus en temps réel.</p>
+        </div>
+        <div class="result-card">
+          <div class="result-card__icon"><i class="ph ph-globe-hemisphere-west"></i></div>
+          <div class="result-card__title">Indépendant des algorithmes</div>
+          <p class="result-card__desc">Votre boutique vous appartient. Pas d'algorithme, pas de panne Instagram, pas de dépendance.</p>
+        </div>
+        <div class="result-card">
+          <div class="result-card__icon"><i class="ph ph-trend-up"></i></div>
+          <div class="result-card__title">Crédible face aux concurrents</div>
+          <p class="result-card__desc">Un site professionnel vous place au même niveau que les marques établies de votre secteur.</p>
+        </div>
+        <div class="result-card">
+          <div class="result-card__icon"><i class="ph ph-clock"></i></div>
+          <div class="result-card__title">Du temps retrouvé</div>
+          <p class="result-card__desc">Fini les DM manuels pour prendre des commandes. Votre boutique automatise tout ça pour vous.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- CONDITIONS                                               -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="section conditions">
+    <div class="container">
+      <div class="tag">Transparence totale</div>
+      <h2 class="section__title">Ce qu'il faut savoir<br />avant de postuler.</h2>
+      <p class="section__subtitle">
+        Cette offre est rendue possible grâce à un cadre précis. Pas de surprise, pas de mauvaise découverte.
+      </p>
+
+      <div class="conditions__grid">
+        <div class="condition-item">
+          <span class="icon"><i class="ph ph-paint-brush"></i></span>
+          <p><strong>Template premium personnalisé</strong>Pas du sur-mesure complet — mais un design professionnel adapté à votre identité.</p>
+        </div>
+        <div class="condition-item">
+          <span class="icon"><i class="ph ph-package"></i></span>
+          <p><strong>Maximum 20 produits</strong>Pour garantir la qualité et le délai de 7 jours.</p>
+        </div>
+        <div class="condition-item">
+          <span class="icon"><i class="ph ph-note-pencil"></i></span>
+          <p><strong>Contenus fournis par vous</strong>Textes, images, logo — vous préparez, on structure et on optimise.</p>
+        </div>
+        <div class="condition-item">
+          <span class="icon"><i class="ph ph-arrows-clockwise"></i></span>
+          <p><strong>1 cycle de modifications inclus</strong>Vos retours intégrés en une fois lors de la phase de test.</p>
+        </div>
+        <div class="condition-item">
+          <span class="icon"><i class="ph ph-globe"></i></span>
+          <p><strong>Domaine & hébergement à votre charge</strong>Env. 15–30€/an. On vous guide sur le meilleur choix.</p>
+        </div>
+        <div class="condition-item">
+          <span class="icon"><i class="ph ph-lightning"></i></span>
+          <p><strong>Délai conditionné à votre réactivité</strong>7 jours si vous êtes disponible et réactif — garanti.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- SELECTION                                                -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="section selection">
+    <div class="container">
+      <div class="tag">Profils recherchés</div>
+      <h2 class="section__title">Cette offre est pour vous<br />si vous cochez ces cases.</h2>
+      <p class="selection__intro">
+        Pour livrer un résultat de qualité en 7 jours, je sélectionne des profils sérieux.
+        Pas de filtre arbitraire — juste les conditions d'un projet réussi.
+      </p>
+
+      <ul class="checklist">
+        <li>
+          <span class="check">✓</span>
+          Vous avez une activité existante ou un lancement imminent
+        </li>
+        <li>
+          <span class="check">✓</span>
+          Vous êtes disponible et réactif dans les 7 jours à venir
+        </li>
+        <li>
+          <span class="check">✓</span>
+          Vos contenus sont prêts ou presque (textes, images, logo)
+        </li>
+        <li>
+          <span class="check">✓</span>
+          Vous avez validé votre budget (500€ ou paiement fractionné)
+        </li>
+        <li>
+          <span class="check">✓</span>
+          Vous avez une vision claire de vos produits à vendre
+        </li>
+        <li>
+          <span class="check">✓</span>
+          Votre motivation à développer votre activité est réelle
+        </li>
+      </ul>
+
+      <a href="#formulaire" class="btn btn--primary" style="font-size:1rem; padding:16px 32px;">
+        Postuler maintenant →
+      </a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- BONUS + SCARCITY                                         -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="section--tight section">
+    <div class="container">
+
+      <div style="text-align:center; margin-bottom: 60px;">
+        <div class="tag">Bonus</div>
+        <h2 class="section__title" style="margin-bottom:28px;">Un geste pour les solidaires.</h2>
+        <div class="bonus-card">
+          <div class="bonus-card__icon"><i class="ph ph-handshake"></i></div>
+          <div class="bonus-card__body">
+            <h4>− 50€ par parrainage validé</h4>
+            <p>
+              Vous connaissez un entrepreneur qui correspond au profil ? Partagez l'offre.
+              Si votre filleul est accepté et passe commande, vous récupérez 50€ directement déduits de votre facture (ou remboursés si déjà réglée).
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="scarcity" id="places">
+        <div class="scarcity__card">
+          <div class="tag" style="border-color: rgba(232,93,93,.3); color: var(--red); background: rgba(232,93,93,.06);">Rareté</div>
+          <h2 class="scarcity__title">10 places. Ce mois-ci seulement.</h2>
+          <p class="scarcity__desc">
+            Pour garantir la qualité de chaque livraison, je limite cette offre à 10 entrepreneurs par mois.
+            Une fois les 10 places prises, l'offre est fermée sans exception.
+          </p>
+
+          <div class="waves">
+            <div class="wave">
+              <div class="wave__label">Vague 1</div>
+              <div class="wave__title">Semaines 1 & 2</div>
+              <div class="wave__sub">3 / 5 places restantes</div>
+              <div class="wave__progress">
+                <div class="wave__bar" style="width: 40%; background: var(--red);"></div>
+              </div>
+            </div>
+            <div class="wave">
+              <div class="wave__label">Vague 2</div>
+              <div class="wave__title">Semaines 3 & 4</div>
+              <div class="wave__sub">5 / 5 places disponibles</div>
+              <div class="wave__progress">
+                <div class="wave__bar" style="width: 0%; background: var(--accent);"></div>
+              </div>
+            </div>
+          </div>
+
+          <a href="#formulaire" class="btn btn--primary" style="font-size:1rem; padding:16px 32px; box-shadow: 0 0 30px rgba(232,93,93,.25);">
+            Sécuriser ma place →
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- FORM                                                     -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="section form-section" id="formulaire">
+    <div class="container">
+      <div class="tag">Candidature</div>
+      <h2 class="form-section__title">Postulez maintenant.</h2>
+      <p class="form-section__sub">
+        Remplissez ce formulaire. Je reviens vers vous sous 24h pour valider votre profil et démarrer.
+      </p>
+
+      <div class="form-card">
+        <form id="selectionForm" onsubmit="handleSubmit(event)">
+
+          <div class="form__row">
+            <div class="form__group">
+              <label class="form__label" for="prenom">Prénom</label>
+              <input type="text" id="prenom" name="prenom" class="form__input" placeholder="Marie" required />
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="nom">Nom</label>
+              <input type="text" id="nom" name="nom" class="form__input" placeholder="Dupont" required />
+            </div>
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="email">Email professionnel</label>
+            <input type="email" id="email" name="email" class="form__input" placeholder="marie@votreboutique.fr" required />
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="activite">Votre activité</label>
+            <select id="activite" name="activite" class="form__select" required>
+              <option value="" disabled selected>Sélectionnez votre profil</option>
+              <option>Freelance / Prestataire de service</option>
+              <option>Artisan / Créateur</option>
+              <option>Petite marque / Boutique physique</option>
+              <option>E-commerçant en démarrage</option>
+              <option>Autre</option>
+            </select>
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="produits">Que vendez-vous ?</label>
+            <input type="text" id="produits" name="produits" class="form__input" placeholder="Ex : bijoux faits main, formations en ligne, vêtements…" required />
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="budget">Budget</label>
+            <select id="budget" name="budget" class="form__select" required>
+              <option value="" disabled selected>Votre option de paiement</option>
+              <option>500€ en une fois</option>
+              <option>2× 250€ sans frais</option>
+              <option>3× 167€ sans frais</option>
+            </select>
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="dispo">Disponibilité</label>
+            <select id="dispo" name="dispo" class="form__select" required>
+              <option value="" disabled selected>Quand pouvez-vous démarrer ?</option>
+              <option>Cette semaine</option>
+              <option>La semaine prochaine</option>
+              <option>Dans 2 semaines</option>
+            </select>
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="message">Dites-moi en 2 lignes pourquoi vous avez besoin d'une boutique en ligne</label>
+            <textarea id="message" name="message" class="form__textarea" placeholder="Mon objectif est de…" required></textarea>
+          </div>
+
+          <button type="submit" class="form__submit">
+            Envoyer ma candidature →
+          </button>
+
+          <p class="form__note">
+            ✔ Réponse sous 24h · ✔ Aucun engagement avant validation · ✔ 0 spam
+          </p>
+        </form>
+
+        <div id="formSuccess" style="display:none; text-align:center; padding: 40px 0;">
+          <div style="font-size: 2.5rem; margin-bottom: 16px;">🎉</div>
+          <h3 style="font-size:1.3rem; font-weight:800; margin-bottom:10px;">Candidature reçue !</h3>
+          <p style="color: var(--muted); font-size:.95rem; max-width:340px; margin:0 auto; line-height:1.65;">
+            Je reviens vers vous sous 24h pour valider votre profil et planifier le démarrage.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- FINAL CTA                                                -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="final-cta">
+    <div class="glow-purple"></div>
+    <div class="container">
+      <h2 class="final-cta__title">
+        Plus un seul jour<br />
+        <span style="background: linear-gradient(135deg, var(--accent2), #c084fc); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">sans votre boutique.</span>
+      </h2>
+      <p class="final-cta__sub">
+        Dans 7 jours, vous pouvez avoir une boutique professionnelle, opérationnelle, et prête à encaisser vos premières ventes.
+      </p>
+      <a href="#formulaire" class="btn btn--primary" style="font-size:1.05rem; padding:18px 36px;">
+        Je veux démarrer cette semaine →
+      </a>
+      <p style="margin-top:20px; font-size:.82rem; color:var(--muted);">
+        Offre valable jusqu'au 30 avril 2026 — ou jusqu'aux 10 places atteintes.
+      </p>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ────────────────────────────────────────────── -->
+  <footer>
+    <div class="footer">
+      <div class="footer__logo">Koris<span>.</span>Digital</div>
+      <div class="footer__links">
+        <a href="#offre">L'offre</a>
+        <a href="#formulaire">Postuler</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="politique-confidentialite.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+      <p class="footer__copy">&copy; 2026 Koris Digital · Tous droits réservés · contact@korisdigital.fr</p>
+    </div>
+  </footer>
+
+  <!-- ─── SCRIPTS ───────────────────────────────────────────── -->
+  <script>
+    // ── Countdown timer ──────────────────────────────────────
+    (function() {
+      const deadline = new Date('2026-04-30T23:59:59').getTime();
+      function tick() {
+        const diff = deadline - Date.now();
+        if (diff <= 0) {
+          ['cd-days','cd-hours','cd-mins','cd-secs'].forEach(id => {
+            document.getElementById(id).textContent = '00';
+          });
+          return;
+        }
+        const days  = Math.floor(diff / 86400000);
+        const hours = Math.floor((diff % 86400000) / 3600000);
+        const mins  = Math.floor((diff % 3600000) / 60000);
+        const secs  = Math.floor((diff % 60000) / 1000);
+        document.getElementById('cd-days').textContent  = String(days).padStart(2,'0');
+        document.getElementById('cd-hours').textContent = String(hours).padStart(2,'0');
+        document.getElementById('cd-mins').textContent  = String(mins).padStart(2,'0');
+        document.getElementById('cd-secs').textContent  = String(secs).padStart(2,'0');
+      }
+      tick();
+      setInterval(tick, 1000);
+    })();
+
+    // ── Form submit handler ──────────────────────────────────
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('selectionForm').style.display = 'none';
+      document.getElementById('formSuccess').style.display   = 'block';
+    }
+
+    // ── Social proof toasts ──────────────────────────────────
+    const toastMessages = [
+      'Un entrepreneur vient de postuler',
+      'Sophie (Lyon) vient de sécuriser sa place',
+      'Thomas (Paris) vient de postuler',
+      'Une place vague 1 vient d\'être prise',
+      'Camille (Bordeaux) vient de postuler',
+      'Marc (Marseille) vient de sécuriser sa place',
+    ];
+
+    let toastIndex = 0;
+
+    function showToast() {
+      const toast  = document.getElementById('toast');
+      const textEl = document.getElementById('toast-text');
+      textEl.textContent = toastMessages[toastIndex % toastMessages.length];
+      toastIndex++;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 3800);
+    }
+
+    // Show first toast after 8s, then every 25–45s
+    setTimeout(() => {
+      showToast();
+      setInterval(showToast, Math.random() * 20000 + 25000);
+    }, 8000);
+
+    // ── Smooth nav highlight on scroll ──────────────────────
+    const navCta = document.querySelector('.nav__cta');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        navCta.style.animation = 'none';
+      }
+    });
+  </script>
+</body>
+</html>
